@@ -1,0 +1,15 @@
+rating_band,opening_family,games,white_win_pct
+1. Under 1500,French Defense,156,51.9
+1. Under 1500,Queen's Pawn Game,124,50.0
+1. Under 1500,King's Pawn Game,245,44.1
+1. Under 1500,Sicilian Defense,266,42.1
+1. Under 1500,Italian Game,143,40.6
+2. 1500-1899,Italian Game,200,53.0
+2. 1500-1899,French Defense,309,50.2
+2. 1500-1899,Sicilian Defense,585,48.0
+2. 1500-1899,Queen's Pawn Game,207,47.8
+2. 1500-1899,King's Pawn Game,95,47.4
+3. 1900+,French Defense,69,53.6
+3. 1900+,Sicilian Defense,180,47.8
+3. 1900+,Italian Game,32,43.8
+3. 1900+,Queen's Pawn Game,42,33.3
